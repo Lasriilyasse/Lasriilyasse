@@ -17,11 +17,6 @@ I did my end-of-studies internship at DXC Technology, where I built Talenty, a r
 
 **Languages**
 
-[![Languages](https://skillicons.dev/icons?i=java,py,js&theme=dark)](https://skillicons.dev)
-## What tools do I use?
-
-**Languages**
-
 [![Languages](https://skillicons.dev/icons?i=java,py,js,php,cpp&theme=dark)](https://skillicons.dev)
 
 Java, Python, JavaScript, PHP, C++, SQL, PL/SQL
