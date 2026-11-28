@@ -18,18 +18,57 @@ I did my end-of-studies internship at DXC Technology, where I built Talenty, a r
 **Languages**
 
 [![Languages](https://skillicons.dev/icons?i=java,py,js&theme=dark)](https://skillicons.dev)
+## What tools do I use?
 
-**Backend & frontend**
+**Languages**
 
-[![Backend & frontend](https://skillicons.dev/icons?i=spring,fastapi,graphql,react&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=java,py,js,php,cpp&theme=dark)](https://skillicons.dev)
 
-**Databases & messaging**
+Java, Python, JavaScript, PHP, C++, SQL, PL/SQL
 
-[![Databases & messaging](https://skillicons.dev/icons?i=postgres,mysql,redis,kafka&theme=dark)](https://skillicons.dev)
+**Backend & APIs**
 
-**Tools**
+[![Backend & APIs](https://skillicons.dev/icons?i=spring,hibernate,fastapi,graphql&theme=dark)](https://skillicons.dev)
 
-[![Tools](https://skillicons.dev/icons?i=git,docker,githubactions,maven,idea,linux&theme=dark)](https://skillicons.dev)
+Spring Boot, Spring MVC, Spring Data JPA / Hibernate, Spring Security, Spring Cloud (Config, Gateway), JEE, FastAPI, REST, GraphQL, gRPC, OpenFeign, Swagger, JWT, OAuth 2.0
+
+**Frontend**
+
+[![Frontend](https://skillicons.dev/icons?i=react,html,css&theme=dark)](https://skillicons.dev)
+
+React, Thymeleaf, HTML, CSS
+
+**Databases**
+
+[![Databases](https://skillicons.dev/icons?i=postgres,mysql,oracle&theme=dark)](https://skillicons.dev)
+
+PostgreSQL (PostGIS), MySQL, Oracle, SQL Server
+
+**Messaging, cache & automation**
+
+[![Messaging, cache & automation](https://skillicons.dev/icons?i=kafka,redis,n8n&theme=dark)](https://skillicons.dev)
+
+Apache Kafka, Server-Sent Events (SSE), Redis, n8n, MinIO
+
+**Testing**
+
+[![Testing](https://skillicons.dev/icons?i=postman&theme=dark)](https://skillicons.dev)
+
+JUnit 5, Mockito, Postman
+
+**DevOps & tools**
+
+[![DevOps & tools](https://skillicons.dev/icons?i=git,github,githubactions,maven,docker,linux,idea,eclipse,androidstudio&theme=dark)](https://skillicons.dev)
+
+Git, GitHub, GitHub Actions, Maven, Docker, Linux / Unix, IntelliJ IDEA, Eclipse, Android Studio, Talend, Power BI
+
+**Methodologies**
+
+Scrum, Agile, UML, MERISE, MVC, Object-Oriented Programming
+
+**Big Data (basics)**
+
+Hadoop, Pig, MapReduce
 
 
 ## How to reach me?
