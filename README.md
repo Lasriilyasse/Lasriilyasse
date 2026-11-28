@@ -27,5 +27,4 @@ I did my end-of-studies internship at DXC Technology, where I built Talenty, a r
 
 ## How to reach me?
 
-- LinkedIn: [ilyasse-lasri](https://www.linkedin.com/in/ilyasse-lasri-b11593217/)
-- Email: ilyasselasri5@gmail.com
+- Linktree: [linktr.ee/Lasriilyasse](https://linktr.ee/Lasriilyasse)
